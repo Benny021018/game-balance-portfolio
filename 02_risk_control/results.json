@@ -1,0 +1,152 @@
+{
+  "source": {
+    "rounds": 10000000,
+    "mean": 0.9665920410684868,
+    "sd": 3.704038843555205,
+    "max": 321.6000061035156,
+    "seed": 20261202
+  },
+  "A_limits": [
+    {
+      "n": 10000,
+      "halfwidth_pct": 12.210835
+    },
+    {
+      "n": 100000,
+      "halfwidth_pct": 3.8614050732502148
+    },
+    {
+      "n": 1000000,
+      "halfwidth_pct": 1.2210835
+    },
+    {
+      "n": 10000000,
+      "halfwidth_pct": 0.3861405073250215
+    }
+  ],
+  "A_detect_n": {
+    "0.5%": 5964179,
+    "1.0%": 1491044,
+    "2.0%": 372761,
+    "5.0%": 59641
+  },
+  "A_false_alarm_sequential": {
+    "1.96": 0.41333333333333333,
+    "3.29": 0.013333333333333334,
+    "4.0": 0.0033333333333333335
+  },
+  "A_bad_release": {
+    "delta": 0.02,
+    "threshold": 4.0,
+    "detected_share_by_2M": 1.0,
+    "median_rounds_to_detect": 505000
+  },
+  "B_players": {
+    "players": 10000,
+    "rounds_each": 1000,
+    "rtp_percentiles": {
+      "1": 0.726741500723362,
+      "5": 0.7877975022517145,
+      "25": 0.8830000011138618,
+      "50": 0.9569750025942922,
+      "75": 1.0383499990701677,
+      "95": 1.169335002686083,
+      "99": 1.275302504286617
+    },
+    "share_below_100pct": 0.6457,
+    "normal_threshold_rtp": 1.3526466722594093,
+    "normal_expected_fp": 5.0,
+    "normal_actual_fp": 23,
+    "empirical_threshold_rtp": 1.4363070914359928
+  },
+  "B_exploiters": {
+    "150%": {
+      "detect_normal": 0.7865,
+      "detect_empirical": 0.62
+    },
+    "200%": {
+      "detect_normal": 0.9995,
+      "detect_empirical": 0.996
+    }
+  },
+  "B_window_10k": {
+    "empirical_threshold_rtp": 1.1017124543695742,
+    "detect_150pct": 1.0
+  },
+  "C_caps": [
+    {
+      "cap_x_bet": 50,
+      "rtp_loss_pct": 1.8930124991059303,
+      "rtp_after": 0.9476619160774276,
+      "hit_one_in": 1081.3148788927335
+    },
+    {
+      "cap_x_bet": 100,
+      "rtp_loss_pct": 0.2438895000696182,
+      "rtp_after": 0.9641531460677907,
+      "hit_one_in": 11135.8574610245
+    },
+    {
+      "cap_x_bet": 150,
+      "rtp_loss_pct": 0.07539149968385697,
+      "rtp_after": 0.9658381260716483,
+      "hit_one_in": 89285.71428571429
+    },
+    {
+      "cap_x_bet": 200,
+      "rtp_loss_pct": 0.02992399960756302,
+      "rtp_after": 0.9662928010724112,
+      "hit_one_in": 123456.79012345678
+    },
+    {
+      "cap_x_bet": 300,
+      "rtp_loss_pct": 0.00024300018310546875,
+      "rtp_after": 0.9665896110666559,
+      "hit_one_in": 5000000.0
+    }
+  ],
+  "C_max_observed": 321.6000061035156,
+  "D_pool": {
+    "rake": 0.03,
+    "modes": {
+      "低": 0.9,
+      "標準": 0.97,
+      "高": 1.03
+    },
+    "upper": 300.0,
+    "lower": -300.0,
+    "rooms": 1000,
+    "rounds_per_room": 100000,
+    "check_every": 1000,
+    "fixed": {
+      "realized_rtp_mean": 0.9666212580703553,
+      "realized_rtp_p5_p95": [
+        0.9480409013362825,
+        0.9853659758429602
+      ],
+      "platform_profit_mean": 3337.8741929644793,
+      "platform_profit_sd": 1153.6622296380453,
+      "platform_profit_p1": 662.8953870570659,
+      "p_platform_loss": 0.005,
+      "pool_min_p1": -2674.8915675863623,
+      "mode_share": null
+    },
+    "control": {
+      "realized_rtp_mean": 0.9698189968468821,
+      "realized_rtp_p5_p95": [
+        0.9655524131254024,
+        0.9740959298566488
+      ],
+      "platform_profit_mean": 3018.1003153117863,
+      "platform_profit_sd": 260.78780405116714,
+      "platform_profit_p1": 2446.888018870018,
+      "p_platform_loss": 0.0,
+      "pool_min_p1": -919.0768223378112,
+      "mode_share": {
+        "低": 0.12223,
+        "標準": 0.73974,
+        "高": 0.13803
+      }
+    }
+  }
+}

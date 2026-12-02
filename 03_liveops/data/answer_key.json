@@ -1,0 +1,15 @@
+{
+  "incident_1": {
+    "what": "wrong reel-3 strip (one L2 -> S)",
+    "server": "C",
+    "from": "2026-10-19",
+    "theory_rtp": 1.1134581012303533,
+    "theory_p_trigger": 0.024762452647068032
+  },
+  "incident_2": {
+    "what": "free-game multiplier x1 instead of x2",
+    "total_bet": 20,
+    "from": "2026-10-10"
+  },
+  "bad_rounds_used": 750614
+}

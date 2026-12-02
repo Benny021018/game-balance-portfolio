@@ -1,0 +1,298 @@
+{
+  "spec": {
+    "rtp": 0.9665061649343877,
+    "sigma": 3.7115,
+    "p_trigger": 0.018279797125950972,
+    "fs_value": 16.34270921018232,
+    "base_rtp": 0.6677647560838443,
+    "sigma_base": 1.7808416232001811,
+    "sigma_fs_per_trigger": 15.61060649935534
+  },
+  "1_overall": {
+    "rounds": 12805335,
+    "rtp": 0.95616,
+    "z_rtp": -7.29193,
+    "base_rtp": 0.66662,
+    "z_base": -1.67896,
+    "p_trigger": 0.01873,
+    "z_trigger": 11.99912,
+    "fs_per_trigger": 13.82154,
+    "z_fs_value": -79.09238,
+    "fs_spins_per_trigger": 12.32088,
+    "hit_rate": 0.51792
+  },
+  "1_daily_out_of_band": 1,
+  "2_by_server": {
+    "A": {
+      "rounds": 4478886,
+      "rtp": 0.94786,
+      "z_rtp": -7.76984,
+      "base_rtp": 0.66643,
+      "z_base": -1.15623,
+      "p_trigger": 0.01829,
+      "z_trigger": 0.2006,
+      "fs_per_trigger": 13.74426,
+      "z_fs_value": -47.64485,
+      "fs_spins_per_trigger": 12.26071,
+      "hit_rate": 0.51817
+    },
+    "B": {
+      "rounds": 3842896,
+      "rtp": 0.94971,
+      "z_rtp": -6.48137,
+      "base_rtp": 0.66642,
+      "z_base": -1.0782,
+      "p_trigger": 0.01843,
+      "z_trigger": 2.1882,
+      "fs_per_trigger": 13.757,
+      "z_fs_value": -44.08026,
+      "fs_spins_per_trigger": 12.23193,
+      "hit_rate": 0.51817
+    },
+    "C": {
+      "rounds": 1922591,
+      "rtp": 1.00026,
+      "z_rtp": 9.21537,
+      "base_rtp": 0.66719,
+      "z_base": -0.3279,
+      "p_trigger": 0.02106,
+      "z_trigger": 28.79407,
+      "fs_per_trigger": 14.13981,
+      "z_fs_value": -28.39654,
+      "fs_spins_per_trigger": 12.68367,
+      "hit_rate": 0.51654
+    },
+    "D": {
+      "rounds": 2560962,
+      "rtp": 0.94719,
+      "z_rtp": -6.08575,
+      "base_rtp": 0.66682,
+      "z_base": -0.62052,
+      "p_trigger": 0.01819,
+      "z_trigger": -1.06291,
+      "fs_per_trigger": 13.77893,
+      "z_fs_value": -35.44768,
+      "fs_spins_per_trigger": 12.2466,
+      "hit_rate": 0.51814
+    }
+  },
+  "2_by_bet": {
+    "20": {
+      "rounds": 5764580,
+      "rtp": 0.86716,
+      "z_rtp": -64.26636,
+      "base_rtp": 0.66798,
+      "z_base": 0.28511,
+      "p_trigger": 0.01879,
+      "z_trigger": 9.10239,
+      "fs_per_trigger": 10.60186,
+      "z_fs_value": -121.02544,
+      "fs_spins_per_trigger": 12.31166,
+      "hit_rate": 0.5179
+    },
+    "40": {
+      "rounds": 3837272,
+      "rtp": 0.97548,
+      "z_rtp": 4.73405,
+      "base_rtp": 0.66821,
+      "z_base": 0.49067,
+      "p_trigger": 0.01864,
+      "z_trigger": 5.30244,
+      "fs_per_trigger": 16.48204,
+      "z_fs_value": 2.38715,
+      "fs_spins_per_trigger": 12.33002,
+      "hit_rate": 0.51808
+    },
+    "100": {
+      "rounds": 2307296,
+      "rtp": 0.9752,
+      "z_rtp": 3.55724,
+      "base_rtp": 0.66697,
+      "z_base": -0.67608,
+      "p_trigger": 0.01871,
+      "z_trigger": 4.87554,
+      "fs_per_trigger": 16.47405,
+      "z_fs_value": 1.74811,
+      "fs_spins_per_trigger": 12.33501,
+      "hit_rate": 0.51791
+    },
+    "200": {
+      "rounds": 896187,
+      "rtp": 0.97235,
+      "z_rtp": 1.49005,
+      "base_rtp": 0.66394,
+      "z_base": -2.03458,
+      "p_trigger": 0.01877,
+      "z_trigger": 3.47652,
+      "fs_per_trigger": 16.42951,
+      "z_fs_value": 0.72118,
+      "fs_spins_per_trigger": 12.30518,
+      "hit_rate": 0.51736
+    }
+  },
+  "2_grid_z": {
+    "A": {
+      "20": -40.54,
+      "40": 0.12,
+      "100": -0.27,
+      "200": -0.21
+    },
+    "B": {
+      "20": -36.35,
+      "40": 0.1,
+      "100": 0.9,
+      "200": -0.42
+    },
+    "C": {
+      "20": -17.75,
+      "40": 12.52,
+      "100": 8.36,
+      "200": 5.24
+    },
+    "D": {
+      "20": -30.18,
+      "40": -0.54,
+      "100": -0.03,
+      "200": -0.43
+    }
+  },
+  "3_components": {
+    "伺服器 C": {
+      "rounds": 1922591,
+      "rtp": 1.00026,
+      "z_rtp": 9.21537,
+      "base_rtp": 0.66719,
+      "z_base": -0.3279,
+      "p_trigger": 0.02106,
+      "z_trigger": 28.79407,
+      "fs_per_trigger": 14.13981,
+      "z_fs_value": -28.39654,
+      "fs_spins_per_trigger": 12.68367,
+      "hit_rate": 0.51654
+    },
+    "伺服器 A/B/D": {
+      "rounds": 10882744,
+      "rtp": 0.94836,
+      "z_rtp": -11.78825,
+      "base_rtp": 0.66652,
+      "z_base": -1.68356,
+      "p_trigger": 0.01832,
+      "z_trigger": 0.91338,
+      "fs_per_trigger": 13.75689,
+      "z_fs_value": -73.95602,
+      "fs_spins_per_trigger": 12.24719,
+      "hit_rate": 0.51816
+    },
+    "押注 20": {
+      "rounds": 5764580,
+      "rtp": 0.86716,
+      "z_rtp": -64.26636,
+      "base_rtp": 0.66798,
+      "z_base": 0.28511,
+      "p_trigger": 0.01879,
+      "z_trigger": 9.10239,
+      "fs_per_trigger": 10.60186,
+      "z_fs_value": -121.02544,
+      "fs_spins_per_trigger": 12.31166,
+      "hit_rate": 0.5179
+    },
+    "押注 40/100/200": {
+      "rounds": 7040755,
+      "rtp": 0.97437,
+      "z_rtp": 4.67872,
+      "base_rtp": 0.66634,
+      "z_base": -1.76213,
+      "p_trigger": 0.01868,
+      "z_trigger": 7.94587,
+      "fs_per_trigger": 16.4727,
+      "z_fs_value": 3.0199,
+      "fs_spins_per_trigger": 12.32848,
+      "hit_rate": 0.51793
+    }
+  },
+  "4_change_points": {
+    "server_C_trigger_rate": {
+      "start": "2026-10-19",
+      "t": 26.1,
+      "before": 0.0186,
+      "after": 0.0249
+    },
+    "bet20_fs_value": {
+      "start": "2026-10-10",
+      "t": 76.2,
+      "before": 16.319,
+      "after": 8.242
+    }
+  },
+  "5_impact": {
+    "server_C_after": {
+      "rounds": 750614,
+      "rtp": 1.07208,
+      "excess_payout": 4209471.0
+    },
+    "bet20_after": {
+      "rounds": 4050373,
+      "rtp": 0.8237,
+      "excess_payout": -11568611.0
+    },
+    "overlap_C_bet20": {
+      "rounds": 337216
+    },
+    "total_bet_amount": 678749480.0
+  },
+  "5_hypothesis_check": {
+    "C、押注 40/100/200、10/19 起（錯輪帶）": {
+      "rounds": 413398,
+      "observed": 1.10701,
+      "predicted": 1.11346,
+      "z_vs_prediction": -0.93,
+      "excess_vs_spec": 4654458.0
+    },
+    "A/B/D、押注 20、10/10 起（倍數 ×1）": {
+      "rounds": 3443031,
+      "observed": 0.81643,
+      "predicted": 0.81714,
+      "z_vs_prediction": -0.35,
+      "excess_vs_spec": -10334119.0
+    },
+    "C、押注 20、10/10–10/18（倍數 ×1）": {
+      "rounds": 270126,
+      "observed": 0.82037,
+      "predicted": 0.81714,
+      "z_vs_prediction": 0.45,
+      "excess_vs_spec": -789506.0
+    },
+    "C、押注 20、10/19 起（兩者同時）": {
+      "rounds": 337216,
+      "observed": 0.90053,
+      "predicted": 0.89246,
+      "z_vs_prediction": 1.26,
+      "excess_vs_spec": -444987.0
+    }
+  },
+  "5_clean_rest": {
+    "rounds": 8341564,
+    "rtp": 0.96631,
+    "z_rtp": -0.11943,
+    "base_rtp": 0.66637,
+    "z_base": -1.7776,
+    "p_trigger": 0.01833,
+    "z_trigger": 1.04652,
+    "fs_per_trigger": 16.35573,
+    "z_fs_value": 0.32604,
+    "fs_spins_per_trigger": 12.25251,
+    "hit_rate": 0.51812
+  },
+  "6_spike": {
+    "date": "2026-10-01",
+    "server": "C",
+    "total_bet": 200,
+    "rounds": 4245,
+    "rtp": 1.0992,
+    "z": 2.33,
+    "max_round_win_x": 83.8,
+    "share_of_day_win_from_one_round": 0.018,
+    "cells_checked": 360,
+    "expected_max_z_rough": 3.43
+  }
+}
